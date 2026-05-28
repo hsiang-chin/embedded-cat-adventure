@@ -1,0 +1,46 @@
+# ─── ESP32 / ESP-IDF ───────────────────────────
+esp32-firmware/build/
+esp32-firmware/managed_components/
+esp32-firmware/sdkconfig.old
+esp32-firmware/.devcontainer/
+esp32-firmware/.clangd
+esp32-firmware/.vscode/
+
+# ─── Flutter / Dart ────────────────────────────
+flutter-game/build/
+flutter-game/.dart_tool/
+flutter-game/.flutter-plugins
+flutter-game/.flutter-plugins-dependencies
+flutter-game/.pub-cache/
+flutter-game/pubspec.lock
+flutter-game/*.iml
+flutter-game/.idea/
+flutter-game/android/.gradle/
+flutter-game/android/local.properties
+flutter-game/android/app/google-services.json
+flutter-game/ios/.generated/
+flutter-game/ios/Flutter/App.framework
+flutter-game/ios/Flutter/Flutter.framework
+flutter-game/ios/Flutter/Flutter.podspec
+flutter-game/ios/Flutter/Generated.xcconfig
+flutter-game/ios/Flutter/flutter_export_environment.sh
+flutter-game/ios/ServiceDefinitions.json
+flutter-game/ios/Runner/GeneratedPluginRegistrant.*
+flutter-game/ios/Pods/
+flutter-game/ios/Podfile.lock
+flutter-game/macos/Flutter/GeneratedPluginRegistrant.swift
+flutter-game/macos/Flutter/Flutter-Debug.xcconfig
+flutter-game/macos/Flutter/Flutter-Release.xcconfig
+flutter-game/windows/flutter/generated_plugin_registrant.cc
+flutter-game/windows/flutter/generated_plugin_registrant.h
+flutter-game/windows/flutter/generated_plugins.cmake
+flutter-game/linux/flutter/generated_plugin_registrant.cc
+flutter-game/linux/flutter/generated_plugin_registrant.h
+flutter-game/linux/flutter/generated_plugins.cmake
+flutter-game/skills-lock.json
+
+# ─── OS ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
