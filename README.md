@@ -7,7 +7,7 @@
 ---
 
 ## 目錄 / Table of Contents
-
+- [影片介紹](影片介紹)
 - [專案簡介 / Overview](#專案簡介--overview)
 - [系統架構 / System Architecture](#系統架構--system-architecture)
 - [硬體需求 / Hardware Requirements](#硬體需求--hardware-requirements)
@@ -19,6 +19,10 @@
 - [素材說明 / Assets](#素材說明--assets)
 - [授權 / License](#授權--license)
 
+---
+
+## 影片介紹
+yt_link : https://www.youtube.com/watch?v=F_ox-CwzaC8
 ---
 
 ## 專案簡介 / Overview
